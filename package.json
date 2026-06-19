@@ -1,0 +1,39 @@
+{
+  "name": "logpilot-node",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js SDK for LogPilot AI. Captures unhandled exceptions and Express.js errors and reports them asynchronously to the LogPilot backend.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "logpilot",
+    "logging",
+    "error-tracking",
+    "monitoring",
+    "express",
+    "observability"
+  ],
+  "author": "Tawfiq Al-Qaidy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tawfiq-alqaidy/logPilot-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Tawfiq-alqaidy/logPilot-node/issues"
+  },
+  "homepage": "https://github.com/Tawfiq-alqaidy/logPilot-node#readme",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
